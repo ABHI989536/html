@@ -213,7 +213,3 @@ let longNames = names.filter(function(name) {
 });
 
 console.log(longNames);
-
-console.log("");
-
-
